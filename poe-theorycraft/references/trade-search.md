@@ -75,6 +75,25 @@ Weighted Sum groups have a high complexity cost. Anonymous API requests were rej
 - Describe mods to the user with the trade site text, not internal affix names.
 - Keep the attributes the build's gems require. A pseudo total such as `pseudo.pseudo_total_dexterity` (`+# total to Dexterity`) can be a required filter, but a minimum on the new item does not guarantee the character stays above the requirement. Equip each candidate in PoB and check the attribute.
 
+## Resistances with fluxes (PoE2)
+
+In PoE2 a flux converts a Fire, Cold or Lightning resistance modifier into another element ([defense-checklist.md](defense-checklist.md), Resistance fluxes). When a magic or rare item needs an elemental resistance, search for any of the three with a Count group instead of requiring one specific element:
+
+```json
+{ "type": "count", "value": { "min": 1 }, "filters": [
+  { "id": "explicit.stat_3372524247", "value": { "min": 35 } },
+  { "id": "explicit.stat_4220027924", "value": { "min": 35 } },
+  { "id": "explicit.stat_1671376347", "value": { "min": 35 } }
+] }
+```
+
+- The ids are `#% to Fire Resistance`, `#% to Cold Resistance` and `#% to Lightning Resistance` (live PoE2 stat data, 28 Dec 2026). Set the min value to what the build needs.
+- Use the explicit stats, not the pseudo totals (`+#% total to ... Resistance`). A pseudo total also counts implicits, runes and "all Elemental Resistances", which a flux does not convert.
+- Keep the other required mods in an `and` group next to this one.
+- If the item needs two resistance modifiers, set the group's `min` to 2. A flux then converts a random one of them, so check that every possible result works.
+- Limit the search to items a flux can modify: `type_filters` `rarity` `rare` (or `magic`), and `misc_filters` `corrupted`, `sanctified` and `mirrored` set to `"false"`.
+- Test each candidate in PoB after the conversion, at the low end of the modifier's tier, and add the flux price to the item price.
+
 ## Tablets (PoE2)
 
 - Uses remaining: `pseudo.pseudo_number_of_uses_remaining`, text `# uses remaining (Tablets)`. Always set `min: 10` for recommended tablets.

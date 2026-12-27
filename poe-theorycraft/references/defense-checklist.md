@@ -15,6 +15,35 @@ Run this for every build and every change. Record the value and its source (PoB 
 - Chaos resistance.
 - Maximum resistance increases.
 
+## Resistance fluxes (PoE2)
+
+When changing gear in PoE2, treat Fire, Cold and Lightning resistance modifiers on magic and rare items as interchangeable, because a flux can convert one into another. This lets you fix a resistance gap without replacing the item, and lets a new item carry the wrong element.
+
+| Flux | Converts a random modifier of | Into |
+|---|---|---|
+| Blazing Flux | Cold or Lightning Resistance | Fire Resistance |
+| Chilling Flux | Fire or Lightning Resistance | Cold Resistance |
+| Crackling Flux | Fire or Cold Resistance | Lightning Resistance |
+| Void Flux | Fire, Cold or Lightning Resistance | Chaos Resistance |
+
+Rules (1.0.0 patch notes, poe2db.tw, poe2wiki.net):
+
+- Only magic and rare items. Do not plan a flux on unique, corrupted, sanctified or mirrored items.
+- One flux converts one random eligible modifier, and it cannot create a second modifier of the same type. If the item has two eligible modifiers, both outcomes are possible; check that either outcome is acceptable.
+- The new modifier keeps an equivalent tier, but its value is rerolled. Test the low end of that tier's range.
+- Maximum resistance and hybrid elemental + chaos modifiers are eligible too, so they can be the one converted. "to all Elemental Resistances" is not converted.
+- No flux converts Chaos back to an elemental resistance. Void Flux gives a lower number than the elemental modifier; read the equivalent range on poe2db.tw before using it.
+
+How to use them:
+
+1. Before replacing an item over a resistance gap, look for an over-capped resistance on an equipped magic or rare item that a flux can move to the missing element.
+2. When a candidate item would uncap a resistance, try a flux on that item or on another equipped item before rejecting the candidate.
+3. Run the converted item in PoB with an `items` variant that uses the edited item text, together with the other changes.
+4. Search for items with a Count group over the three resistances instead of one fixed element ([trade-search.md](trade-search.md), Resistances with fluxes).
+5. Add the flux price to the cost of the change and name the flux and the item it goes on.
+
+PoE1 has no fluxes. Do not apply this section there.
+
 ## Ailments, curses, stun
 
 - Curse reduction or curse immunity (PoE2 `CurseEffectOnSelf`, 100 means full effect).

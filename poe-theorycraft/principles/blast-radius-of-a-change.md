@@ -5,7 +5,7 @@ For every change, work out what else it touches, then verify the result with a r
 ## What a change can touch
 
 - **Attributes and requirements.** Losing Strength, Dexterity or Intelligence can disable gems or gear.
-- **Resistances and caps.** Swapping an item can uncap a resistance.
+- **Resistances and caps.** Swapping an item can uncap a resistance. In PoE2, check whether a resistance flux can fix that before rejecting the swap ([../references/defense-checklist.md](../references/defense-checklist.md), Resistance fluxes).
 - **Spirit or reservation (PoE1 auras).** A lost source can disable a persistent buff or aura.
 - **Passive points.** A jewel or item that grants points or allocates notables changes the tree.
 - **Conditions.** Low life, charges, ailments, buffs on you or the enemy, weapon sets.

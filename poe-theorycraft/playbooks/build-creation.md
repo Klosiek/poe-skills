@@ -9,7 +9,7 @@ Goal: design a new build or league starter that meets the user's goal.
 5. **Damage.** Main skill, supports, scaling.
 6. **Spirit / reservation.** Plan Spirit gems and their supports, or PoE1 auras, and check they fit the available Spirit or reservation. Verify each one actually helps this build, and weigh extra Spirit on gear against the other stats that slot could carry.
 7. **Tree and points.** Fit the tree to the available passive points at the target level.
-8. **Gear.** Every slot and jewels, with trade searches and price estimates. Note leveling or budget versions.
+8. **Gear.** Every slot and jewels, with trade searches and price estimates. Note leveling or budget versions. In PoE2, plan elemental resistances on magic and rare gear as interchangeable through fluxes, and search for them with a Count group ([../references/trade-search.md](../references/trade-search.md), Resistances with fluxes).
 9. **Speed and comfort.** Movement, clear and skill speed. Add item rarity only once the build is solid.
 10. **Numbers.** DPS and EHP for each candidate in the same scenario.
 11. **Patch check.** Verify key interactions for the current patch.
